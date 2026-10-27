@@ -1,0 +1,43 @@
+{
+  "cheat_features": [
+    "tab_switches",
+    "face_not_detected_count",
+    "multiple_faces_count",
+    "avg_time_per_question",
+    "copy_paste_events",
+    "mouse_idle_time",
+    "answer_speed_variance"
+  ],
+  "grader_features": [
+    "tfidf_cosine",
+    "keyword_recall",
+    "keyword_precision",
+    "jaccard",
+    "bigram_overlap",
+    "length_ratio"
+  ],
+  "normal_mean": {
+    "tab_switches": 3.065,
+    "face_not_detected_count": 1.086,
+    "multiple_faces_count": 0.129,
+    "avg_time_per_question": 58.804,
+    "copy_paste_events": 0.58,
+    "mouse_idle_time": 121.724,
+    "answer_speed_variance": 10.42
+  },
+  "normal_std": {
+    "tab_switches": 1.936,
+    "face_not_detected_count": 1.114,
+    "multiple_faces_count": 0.401,
+    "avg_time_per_question": 15.144,
+    "copy_paste_events": 0.829,
+    "mouse_idle_time": 53.317,
+    "answer_speed_variance": 4.529
+  },
+  "cheat_model": "Random Forest",
+  "grader_model": "Ridge Regression",
+  "thresholds": {
+    "low": 0.4,
+    "high": 0.7
+  }
+}
